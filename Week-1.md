@@ -66,8 +66,28 @@ The user will mainly search for
 * Gym member 
 
 ### User Actions
+In order to start using the program, the user needs to do the following things:
+* Register
+* Login
+* Logout
+
+* Fill Profile
+* Add Gym locations
+* Add Gym membership
+* Add Gym stats
+* Add Gym Schedule
+
+* Send Messages
+* Receive Messages
+* Attend a Date
+* Export date to iCalendar or similar program
+* Upload Profile picture
 
 ### Playful User Interactions
+* Amount of hours spent in Gym
+* Favorite exercise
+* Give a hoohah (Arms up)
+* Golden belt for members that filled in everything correctly (top members)
 
 ### User Journeys
 
