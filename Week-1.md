@@ -1,1 +1,9 @@
-Week 1
+# Week 1
+
+# Table of Contents
+
+# Competitor Analysis
+
+## Sources
+## 
+
