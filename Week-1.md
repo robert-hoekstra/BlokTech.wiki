@@ -7,9 +7,6 @@
 - [User Actions](#user-actions)
 - [Playful User Interactions](#playful-user-interactions)
 - [User Journeys](#user-journeys)
-  * [Highly active users](#highly-active-users)
-  * [Moderate active users](#moderate-active-users)
-  * [Professional Users](#professional-users)
 - [Branding Style Guide](#branding-style-guide)
   * [Moodboard](#moodboard)
 
@@ -87,17 +84,53 @@ In order to start using the program, the user needs to do the following things:
 * Amount of hours spent in Gym
 * Favorite exercise
 * Give a hoohah (Arms up)
-* Golden belt for members that filled in everything correctly (top members)
+* Golden Price Badge for members that filled in everything correctly (top members)
 
 ### User Journeys
-
-#### Highly active users
-
-#### Moderate active users
-
-#### Professional Users
+* Goes to the gym everyday/ mobile / cares about online reputation/ Checks phone frequently
+* Goes to the gym everyday/ multi-device/ Does not check his media often
+* Goes to the gym occasionally/ multi-device/ Checks all devices frequently
+* Goes to the gym on a regular basis / mobile/ checks his media heavily
+* Goes to the gym on a irregular basis/ mobile/ checks his media while working out
+* Goes to the gym on a daily basis/ Multi-device/ Checks his phone only after and pre-workout
+* Works out with friends on a irregular basis/ multi-device/ checks phone occasionally
+* Works out solo/ mobile/ checks phone frequently
 
 ### Branding Style Guide
+#### The User
+
+##### Who is my customer
+A single man or woman that has a gym membership and is looking for a serious relationship trough online-dating
+
+##### What does my user do
+My user works out in a gym. He is single and looking for other people to meet. My user cares about his health and is trying to become a better version of him/herself. He or she does so by working out and caring about food intake.
+
+##### Where does my user spend his money on
+Food, gym membership, gym equipment, nutritions, mobile phone, data plan
+
+#### Logo
+A barbell with two hearts instead of metal rings <3
+
+#### Colors
+Black
+Grey
+Yellow
+White
+
+#### Fonts
+Body - Helvetica   
+Headings - Archivo Narrow   
+Subtitles - Archivo Narrow Fine   
+
+#### Visuals
+Couples working out
+Sweaty abs
+Ripped guys in workout gear
+Sexy girls in workout gear
+Sporting clothes
+People meeting in the gym
+Gym accessoires
+
 
 #### Moodboard
 
