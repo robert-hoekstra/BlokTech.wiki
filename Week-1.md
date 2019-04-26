@@ -130,8 +130,35 @@ Sexy girls in workout gear
 Sporting clothes
 People meeting in the gym
 Gym accessoires
+White dotted lines
+Flat Design
 
 
 #### Moodboard
+[Moodboard (Pinterest)](https://pin.it/po7ae4r5wgaqbg)
+
+#### Design Principles
+##### Key Factors
+* Application based smartphone
+* JavaScript, HTML5, CSS3
+* Dataplan required by user
+* iOS and Android compatibility
+* Responsive
+* Adaptive
+* Low on memory usage
+
+##### Programs
+Visual Studio Code  
+Sketch  
+GitHub  
+JavaScript Library  
+Google Chrome (testing and developing)  
+Terminal (Shell Commands)  
+
+##### Prototyping
+* Wireframes in google draw 
+* Branches. Commit & Pull  
+* Test on real devices  
+
 
 
