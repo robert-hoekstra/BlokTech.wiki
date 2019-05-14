@@ -103,7 +103,20 @@ When you have multiple matches. The system makes a collection of all your matche
 * When I am in an online dating environment I want to easily find potential candidates so I can spend more time working out.  
 * When I am going to workout I want to meet people with a similar schedule so I can meet new people and workout together.  
 * When I am going to meet new people I want to update my profile so I can show others when I am available to workout.  
-* When I am searching for gympartners I want to describe what kind of lifter I am so other people can match with my profile.  
+* When I am searching for gympartners I want to describe what kind of lifter I am so other people can match with my profile.
+
+_I added new job stories after attaining feedback from Danny (as of 14-5-2019)
+* When I want to add my training schedule to my account I want to do it fast and easy via my smartphone so I can update my account while training or on the go.
+
+* When I want to find local gym members I want to use the location services on my device so I can easily find other people.
+
+* When I create an account I want the system to validate my address when I enter my zipcode so I am sure that I submit the right details.
+
+* When I have a match with a member I want to schedule a date with that person so I can meet the person in person.
+
+* When I am at the gym I want to see if other Love Can't Weight members are nearby so that I can introduce myself to them.
+
+* When I am searching for members I want to retrieve profile information from those members so I can validate the person in real life.
 
 ## Static Site
 My Static site will be hosted on a local machine.
