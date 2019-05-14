@@ -105,7 +105,7 @@ When you have multiple matches. The system makes a collection of all your matche
 * When I am going to meet new people I want to update my profile so I can show others when I am available to workout.  
 * When I am searching for gympartners I want to describe what kind of lifter I am so other people can match with my profile.
 
-_I added new job stories after attaining feedback from Danny (as of 14-5-2019)
+_I added new job stories after attaining feedback from Danny (as of 14-5-2019)_
 * When I want to add my training schedule to my account I want to do it fast and easy via my smartphone so I can update my account while training or on the go.
 
 * When I want to find local gym members I want to use the location services on my device so I can easily find other people.
@@ -123,7 +123,8 @@ My Static site will be hosted on a local machine.
 The url will be updated if I choose to host the site online or somewhere else (GitHub).
 
 ### Sitemap
-[Sitemap](https://octopus.do/wzcugde233a)
+![Sitemap Love can't Weight](https://github.com/robert-hoekstra/BlokTech/blob/master/afbeeldingen/Schermafbeelding%202019-05-07%20om%2010.47.35.png?raw=true)
+
 
 ### Wireframes
 
