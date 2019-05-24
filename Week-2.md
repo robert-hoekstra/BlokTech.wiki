@@ -118,6 +118,14 @@ _I added new job stories after attaining feedback from Danny (as of 14-5-2019)_
 
 * When I am searching for members I want to retrieve profile information from those members so I can validate the person in real life.
 
+_I added new narrowed down job stories after attaining feedback from Danny (as of 24-5-2019)_
+
+* When I am using the dating app I want to change my picture in my account so I can keep on improving my online appearance
+
+* When I am changing my profile picture I want to crop and resize my picture so it fits the avatar perfectly.
+
+* When I have added my training schedule to my account I want to copy the whole schedule for the next week so it saves me a lot of time updating my account.
+
 ## Static Site
 My Static site will be hosted on a local machine.
 The url will be updated if I choose to host the site online or somewhere else (GitHub).
