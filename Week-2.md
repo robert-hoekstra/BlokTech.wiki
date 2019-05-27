@@ -132,6 +132,8 @@ _I added new narrowed down job stories after attaining feedback from Danny (as o
 
 * When I view my profile I want to edit it in a fast way so I can update my account on a regular basis.
 
+* When I am looking for other single gymmembers I want to update my profile and edit my preferences so I can be matched to people that have a high chance of being a good match.
+
 ## Static Site
 My Static site will be hosted on a local machine.
 The url will be updated if I choose to host the site online or somewhere else (GitHub).
