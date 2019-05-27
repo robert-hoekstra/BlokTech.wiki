@@ -71,7 +71,9 @@ What I need from my user is:
 * Valid Username   
 * Valid Password   
 * e-mail address  
-* age (only 18+)  
+* age (only 18+)
+* Height
+* Weight
 
 With the above information one can opt for a new account, however that is not sufficient to go on a date with possible matches. In order to start dating one needs to add more information. Described in the Functionalities section below.
 
