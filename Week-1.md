@@ -156,7 +156,8 @@ Google Chrome (testing and developing)
 Terminal (Shell Commands)  
 
 ##### Prototyping
-* Wireframes in google draw 
+* Wireframes in Sketch
+* Octopus.Do 
 * Branches. Commit & Pull  
 * Test on real devices  
 
