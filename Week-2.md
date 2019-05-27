@@ -128,6 +128,10 @@ _I added new narrowed down job stories after attaining feedback from Danny (as o
 
 * When I have added my training schedule to my account I want to copy the whole schedule for the next week so it saves me a lot of time updating my account.
 
+* When I am looking for matches I want to find people based on my preferences and information so I can meet up with people that are most likely suitable for a good relationship.
+
+* When I view my profile I want to edit it in a fast way so I can update my account on a regular basis.
+
 ## Static Site
 My Static site will be hosted on a local machine.
 The url will be updated if I choose to host the site online or somewhere else (GitHub).
