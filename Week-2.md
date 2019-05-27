@@ -141,7 +141,7 @@ The url will be updated if I choose to host the site online or somewhere else (G
 
 
 ### Wireframes
-
+[Sketch Wireframes PDF (mid-fidelity) ](https://github.com/robert-hoekstra/BlokTech/blob/master/Lovecantweight.pdf)
 ### Website URL
 [Love can't Weight](https://github.com/robert-hoekstra/BlokTech/tree/master/Website)
 
