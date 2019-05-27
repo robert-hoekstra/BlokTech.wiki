@@ -41,11 +41,11 @@ In order to change or add above information, one needs to create a profile. A pr
 
 #### Should Have
 * Connection with a digital scale the updates the values in somebody's profile.
+* Database of gym locations in the Netherlands to select gyms in a list.
 
 #### Could Have
 * Picture
 * User Experience Research
-
 
 #### Wont't Have
 * Integration with biometric values downloaded out of a government system such as DigiD.
