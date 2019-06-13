@@ -469,16 +469,43 @@ I used the link below to customize my profile.
 [A pretty neat website with a customization tutorial](https://natelandau.com/my-mac-osx-bash_profile/)
 
 ## Theme
-You can also change a lot of preferences trough the preference options. Such as themes and color usage. But also how the cursor reacts or add some shortcuts. 
+You can also change a lot of preferences trough the preference options. Such as themes and color usage. But also how the cursor reacts or add some shortcuts.
 
 # GIT
+## What is GIT
+Git is version management system. The system can read and contain complete file directories. Git works with repositories. Within the repositories one can make branches. 
+
+Branches are basically copies of the masterbranch/repository. By making a branch you can work simultaneously on a piece of code without overwriting the master branch. When one is done developing in his branch. He can commit a pull request. Which eventually will merge with the master branch. Thus overwriting files and updating the Repository.
+
+Repositories can be requested via several tools. Such as Github, GitHub Desktop, GitLab. But we can also use the terminal to contact with git! 
+
+To do so one needs to install git on his machine first. The tutorial for installing GIT can be found here: [Install GIT Locally](https://gist.github.com/derhuerst/1b15ff4652a867391f03#file-mac-md)
+
+## Why do we use GIT
+We use GIT so we can work on a code project with multiple users. But we also have a form of version control of the application. We can commit, pull and comment on changes. And afterwards we can see all the changes being made and by whom.
+
+Git is also very handy as a form of backup.
+When one has comitted to a git (online) the git repo can be retrieved and cloned on an other machine.
+
 ## Forks
-## Code Projects
-## Contribution
+Within Git we can work with forks, called branches. Branches are a nice method that allows multiple users to work on the same piece of code without interfering with each other. When one is done with a fork it can request a pull request so that the fork/branch can be merged again with the master branch.
+
+## Issues
+A lot of packages and programs are available on GitHub as wel. This is great because everybody of the Git community can see and clone a repo and work on hotfixing. Because a lot of people for instance can use a package via de NPM manager. An application can quickly grow in the amount of users, thus a lot of bugs are most likely to be discovered. 
+
+When somebody found such a bug it can shoot in an issue and give a proper description of the problem. How to reproduce the problem and how it possibly can be fixed.
+
 ## Commit
-## Version Managing
+Committing is a form of compiling your directory so it is ready to be pushed into a branch. Committing is a form of snapshots of your project.
+
+## Push
+When you are done with all your commits you can also make a push. By pushing your commits you actually make changes to the branches/repo where the commits were allocated to. So before this stage, nothing changes to the live repo/branch. Until you make the actual push happen.
+
 ## GitHub
 ## GitHub Desktop
+GitHub Desktop is a GUI that makes all your connected repo's (locally) and branches available in a user interface. One can also commit and push (and pull) within the client if the repo's are connected to a url in github.
+
+NOTE: If you change branches in GitHub Desktop the previous branch becomes 'hidden' it might look like those files are deleted but that is not the case.
 
 # Code Editors
 ## What is a Code Editor
