@@ -407,22 +407,69 @@ We use linters to assist us in writing clean and neat code. A linter will tell u
 
 ## Popular JavaScript Linters
 ### EsLint
+* Support is up to date
+* Easy Output
+* Better checking of problems
+
 ### JsLint
+* No Configuration
+* No Custom Rules
+* Errors can be really hard to understand
+
 ### JsHint
+* Possibility to Configurate
+* Can be very strict or very relaxed
+* Library Support
+
 ### JSCS
+* Aimed to proper writing of code instead of syntax.
+* Not really a support of error handling.
 
 ## Popular CSS Linters
+
 ### CSSLint
+* Plugable
+* Custom Rules
+* Aims at efficiency
+* Discovers pattern problems
+* Parse code in website at [csslint](csslinst.net)
+
 ### StyleLint
+* Share configurations
+* Autocorrect
+* Understands latest CSS syntax
+* 170 built-in rules
+* Well tested
+
 ### CSSNano
+* NPM Package
+* Based on minifying css code (up tp 54% file reduction)
+* Postproduction CSS file compiler
+
 ### Dirty Markup
+* Online tool
+* Can handle HTML and JavaScript as wel
+* Configuration options
 
 # Terminal (shell)
 ## What is the Terminal
+The terminal is de command-line interface on an operating system. For this case I worked on a OSX operating system. This the terminal is running with a 'bash' profile by default. The terminal is an interface where one can execute specific commands wrote down on the command line.
+
 ## Why do we use the Terminal
+We use the terminal for quite a lot during the project.
+We can navigate, make directories, create empty files, install packages, execute and run programs. The terminal enables a user to execute specific commands that would otherwise be impossible to do trough the default osx functionalities.
+
 ## Bash
-## Pro's Con's
-## Customization
+The terminal uses different kinds of profiles to run. For this project it is mandatory to have a bash profile. The bash profile enables us to work with the packages and applications such as node, express and NPM.
+
+We can also customize our bash.profile. By customizing the bash profile we can change the behaviour of the terminal and the commandline. My commandline now tells me where I am and at what timestamp I executed a command. Also it asks me 'What would you like me to do 🎤.
+
+I used the link below to customize my profile.
+
+[A pretty neat website with a customization tutorial](https://natelandau.com/my-mac-osx-bash_profile/)
+
+## Theme
+You can also change a lot of preferences trough the preference options. Such as themes and color usage. But also how the cursor reacts or add some shortcuts. 
 
 # GIT
 ## Forks
