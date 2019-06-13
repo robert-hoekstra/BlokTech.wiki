@@ -536,9 +536,46 @@ I started to love VSC even more. Some reasons why I like it:
 
 ### Extensions
 I installed quite some extensions that improve my workflow. the extensions that I installed are.
+
+#### Code Runner
+Code runner is an extension that gives the ability to run various pieces of code (multiple languages) within the code editor.
+
+#### Dracula Official
+Dracula Official is in my opinion a great theme that changes color for the whole GUI but also for the syntax of all languages.
+
+#### ESLint
+The ESLint extension is an extension that checks my (JavaScript) code live while writing. It checks for definitions, syntax and code errors.
+
+#### HTML Boilerplate
+This extension is a beast. Just by typing HTML it will generate a complete boilerplate for HTML5 in which one can work.
+
+#### Hyper JavaScript
+Hyper JavaScript is great. Just like HTML Boilerplate we can just write something like `for` and it will generate a for loop in which we can adjust the variables later on.
+
+#### IntelliSense for CSS class names in HTML
+This extension is smart, it can read outside of a specific file you are working on. So if we want to add a css class to an html element it will search in all files and autocomplete while you are writing a classname.
+
+#### NPM
+This extension runs npm scripts defined in the package.json file. It validates installed modules against the dependencies defined in the package.json.
+
+#### NPM Intellisense
+Same goes for IntelliSense for CSS class names in HTML. This extension autocompletes stuff like `var express = require('AUTOCOMPLETE')` So it discovers packages within your workspace. Very useful to exclude typos!
+
+#### Open HTML in Default Browser
+Right click, open to default browser. Nothing more nothing less.
+
+#### Prettier - Code formatter
+This should make stuff prettier. Except I did not yet get it to work properly.
+
 ### WorkSpaces
+Workspaces are great. In VSC you can define a workspace and have a complete overview of all the files available in the directory. You get notified if a file has been changed (dots) and we can save changes from within VSC. Workspaces also enhance the functionality of the extensions written above.
+
 ### Themes
+VSC comes with a lot default themes. And it also gives the option the install free and paid themes.
+
+I choose for the Dracula Official Theme. I really like the purple/blue interface and the syntax coloring is really great easy to oversee. 
+
 ## Other Code Editors
-### Sublime
-### Brackets
-### Atom
+* Sublime <- In my opinion a lesser version of VSC. Same functionalities but less graphical and not really user-friendly if it comes to adding and modifying the editor.
+* Brackets <- Live preview of your html
+* Atom
