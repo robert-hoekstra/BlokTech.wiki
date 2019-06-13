@@ -268,20 +268,48 @@ In express it is easy to add new functionalities by adding middleware and packag
 Templating is a method to develop fast and dynamic web applications. Templating makes it possible to write 'views' and 'partials' that can be combined together on multiple pages. This editting only one file will result in updating all the pages where the given partial is included.
 
 ## Views and Partials
-When using EJS we work with Views and Partials in your application directory. Views are pages that include partials. We can make all kinds of partials such as a head, header and footer partial. We can then include those partials in a page within the views folder by using the `<%= footer.ejs %>` syntax.
+When using EJS we work with Views and Partials in your application directory. Views are pages that include partials. We can make all kinds of partials such as a head, header and footer partial. 
 
 ## Including
+We can then include those partials in a page within the views folder by using the `<%= footer.ejs %>` syntax.
+
+Including makes it easy to dynamically build webpages and to update a single partial on multiple locations. By editting the partial itself.
 
 ## Why do we use Templating
+We use templating to make a dynamic page. With Express we can serve static and dynamic files. however we want to serve content to the user when he calls for a unique URL such as a generated url for a user-profile. By using views and partials we van serve a server-side generated html page to the client.
+
+Templating makes it fast and easy to write dynamic elements. 
 
 ## EJS
+After several tries of different templating engines I used EJS. I think that EJS is a pretty solid templating engine and it is easy to understand and implement in a project.
+
+## Start Using EJS
+To start using EJS I highly recommend [This tutorial](https://scotch.io/tutorials/use-ejs-to-template-your-node-application)
+
+It explains how to setup your application and how to combine express with EJS. 
+
+If you want to use layouts one can install EJS Locals and EJS Express Layouts. However I have not used those applications.
+
 ### Pro's Con's
+**Pro**
+* Easy to understand
+* The use of views and partials
+* Including is easy!
+* Documentation is great
+* Lot's of online tutorials
+
+**Con**
+* Lack of Layout support.
+* Different to PUG, therefore some tutorials can be quite hard to follow.
+* The use of Views and Partials might be a bit confusing at first.
 
 ## Other Templating Engines
-### PUG
+* PUG < uses a specific method of indenting to write and include HTML
+* Handlebars < Easy syntax and use of layouts. Might be a better option than EJS in terms of writing better dynamic files.
 
 # MongoDB
 ## What is MongoDB
+
 ## Why do we use MongoDB
 ## How to use MongoDB
 ## Pro's and Con's of MongoDB
