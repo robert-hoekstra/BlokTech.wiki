@@ -509,9 +509,36 @@ NOTE: If you change branches in GitHub Desktop the previous branch becomes 'hidd
 
 # Code Editors
 ## What is a Code Editor
+A code editor is essentially a text editor that is optimized to work with code.
+A code editor most likely changes behaviour based on the filetype you are working in.
+
+Code editors contain different kinds of syntax profiles that can be selected so that we have some kind of 'grammar check' on the syntax of our code. Just like we are used from programs like Microsoft Office Word and Apple Pages.
+
+Code editors make coding easier and most of the time they make working within a directory easier (it can see multiple documents connected with each other).
+
 ## Why do we use a Code Editor
+We use a code editor for various reasons. Of course to write code in different languages. But also to be more productive while writing code. There are a lot of different editors (see the latest section of this chapter).
+
 ## Visual Studio Code
+I used to write code in Sublime for quite a long time. During this year I switched to Brackets because of the live projection of your application in a browser which I found very handy.
+
+However during this project I switched to Visual Studio Code. At first I did so because I wanted to run JavaScript within a local console (instead of needing a browser all the time). Later on when I fully understood JavaScript on a local machine. 
+
+I started to love VSC even more. Some reasons why I like it:
+* File management
+* Extensions
+* Linters
+* Console
+* Run Code
+* Workspaces
+* Themes
+* Source control (GIT)commit via your code editor!
+
 ### Extensions
+I installed quite some extensions that improve my workflow. the extensions that I installed are.
 ### WorkSpaces
 ### Themes
 ## Other Code Editors
+### Sublime
+### Brackets
+### Atom
