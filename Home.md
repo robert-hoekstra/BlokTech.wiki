@@ -1,1 +1,1 @@
-Welcome to the BlokTech wiki!
+Welcome to the Love can't Weight wiki!
