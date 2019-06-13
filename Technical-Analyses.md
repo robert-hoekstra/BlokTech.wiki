@@ -400,7 +400,11 @@ This will setup mongoDB trough the Mongoose package. When running `Node app.js` 
 
 # Linters
 ## What is a Linter
+A linter is a piece of smallware that checks if code for a given language is written according the right syntax and markup (indenting, white space, lines etc) It helps the developer to write clean code so that it will be uniform between all users of the same linter.
+
 ## Why do we use Linters
+We use linters to assist us in writing clean and neat code. A linter will tell us beforehand if something is wrong and that the code will most likely break or run. Linters are a must in my opinion. They help me write better code and understand the language syntax faster than I would without the linter. There are a lot of online linters in which you can parse your code in but you can also install a linter inside of your code editor, which I did. You can read more about it under the extensions section of Visual Studio Code in this wiki.
+
 ## Popular JavaScript Linters
 ### EsLint
 ### JsLint
