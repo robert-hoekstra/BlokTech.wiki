@@ -1,4 +1,4 @@
-# Week 2
+# Research and Concept (.pt2)
 - [Branding Research](#branding-research)
   * [Style Guide](#style-guide)
     + [The User](#the-user)
