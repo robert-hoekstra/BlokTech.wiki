@@ -1,4 +1,4 @@
-# Week 1
+# Research and Concept pt2
 ## Table of Content
 - [Competitor-Analysis](#competitor-analysis)
   * [Other Dating Sites](#other-dating-sites)
