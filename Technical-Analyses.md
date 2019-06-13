@@ -240,10 +240,45 @@ Express makes it easy for us to implement routing to our application. Long story
 This makes it possible to handle and serve page-requests. But also to serve status codes to the user and handle error messages.
 
 ## Pro's and Con's of Express
+**Pro**
+* Quick setup
+* Well Documented
+* Support of middleware
+* Support of packages
+**Con**
+* Hard to understand/learn
+* Error messages are somewhat useless for beginners
+* Security and functionality are not straightforward
+* There is no go to or best way to set up your express installation. Which can get really frustrating.
+
 ## Add new functionalities
+In express it is easy to add new functionalities by adding middleware and packages. This combination with Node, MongoDB and AngularJS is called the MEAN-Stack. And it is a pretty solid framework to start developing JavaScript driven applications.
+
 ## Alternatives
+* Koa
+* Strapi
+* Hapi
+* FeathersJS
+* Sails.JS
 
 [Express Website](https://expressjs.com)
+
+# Templating
+## What is Templating
+Templating is a method to develop fast and dynamic web applications. Templating makes it possible to write 'views' and 'partials' that can be combined together on multiple pages. This editting only one file will result in updating all the pages where the given partial is included.
+
+## Views and Partials
+When using EJS we work with Views and Partials in your application directory. Views are pages that include partials. We can make all kinds of partials such as a head, header and footer partial. We can then include those partials in a page within the views folder by using the `<%= footer.ejs %>` syntax.
+
+## Including
+
+## Why do we use Templating
+
+## EJS
+### Pro's Con's
+
+## Other Templating Engines
+### PUG
 
 # MongoDB
 ## What is MongoDB
@@ -292,13 +327,5 @@ This makes it possible to handle and serve page-requests. But also to serve stat
 ### Themes
 ## Other Code Editors
 
-# Templating
-## What is Templating
-## Why do we use Templating
 
-## EJS
-### Pro's Con's
-
-## Other Templating Engines
-### PUG
 ### Handlebars
