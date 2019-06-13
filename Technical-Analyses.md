@@ -117,8 +117,6 @@ JavaScript can be used on the client side to enhance a webpage or add more funct
 ## Server-Side
 JavaScript can also be used for server-side-scripting. Thus the client does not need JavaScript as the server serves different files already worked on by JavaScript.
 
-## Pro's Con's
-
 ### Advantages
 * Speed
 * Simplicity
@@ -220,6 +218,7 @@ The sole purpose of installing packages this way and not just .zipping the whole
 Express.JS is a web application framework for Node.jS. It makes it possible to develop web applications and use API's within the framework. It can serve static and dynamic files. it uses a templating engine to make developing web applications faster and more dynamic.
 
 ## Why do we use Express.JS
+We use Express so that we have a application that can serve files static and dynamically. Express works great with NPM and MongoDB. Therefore it is a great framework to build a javascript application on.
 
 ## Installing Express
 To install Express we can use the NPM commandline-client. By typing `npm install -g express` express.js will be installed globally on your machine.
