@@ -309,11 +309,86 @@ If you want to use layouts one can install EJS Locals and EJS Express Layouts. H
 
 # MongoDB
 ## What is MongoDB
+MongoDB is a database client that can run online or locally. It is used to create collections and store data in a dataset. By using a database an application can retrieve and write data to and from the database.
 
 ## Why do we use MongoDB
+We use MongoDB to create users and store information / data that we need in order to make our dating application work.
+
+## Install MongoDB
+[Install Guide to MongoDB (OSX)](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-os-x/)
+
+Follow the instructions from the MongoDB website to install MongoDB.
+
+Make sure that your terminal supports a brew profile. To install brew, go to the following link [Install Brew](https://brew.sh/#install)
+
 ## How to use MongoDB
+We can use Mongo by using the Mongo commandline-client. Start a new terminal and hit `mongod` to start the environment.
+
+Type `use DATABASE_NAME` to create a new database and automaticaly switch to the given database.
+
+You can check if you are in the right database by using `db`. To show all databases use `show dbs` 
+
+Inside your newly created database you can create a collection. Collections are parts in your database where data is being stored. Such as: account, articles, products etc.
+
+Use `db.createCollection(name, options)` to create a collection.
+
+MongoDB can be quite a bummer and hard to work/communicate with. To make life easier we can use Mongo Compass. Get it here: [Install MongoDB Compass](https://www.mongodb.com/products/compass)
+
+Compass gives us a Graphical User Interface in where we can see, create, delete and modify our databases and collections.
+
+## Include MongoDB in Express
+in order to let express communicate with MongoDB we have to follow a few requisites. 
+I installed mongoose to my dependencies by using `npm install --save mongoose`
+When mongoose is installed we edit our app.js with the following lines of code:
+
+```
+const mongoose = require('mongoose');
+mongoose.connect('mongodb://localhost:27017/lcw1');
+let db = mongoose.connection;
+
+// Check for DB connection
+db
+.once('open', function(){
+    console.log('Connected to MongoDB');
+})
+.on('error', function(){
+    console.log(err);
+});
+
+```
+
+This will setup mongoDB trough the Mongoose package. When running `Node app.js` (or `nodemon app.js`) We will get feedback in the terminal telling us that the connection to the database has been made.
+
 ## Pro's and Con's of MongoDB
+
+**Pro**
+* Quick setup of local database
+* Synergy within the MEAN stack
+* MongoDB Compass to check on MongoDB
+
+**Con**
+* Pretty abstract
+* Files are hard to find/ hidden
+* There is a bug in the latest version which can cause data loss on shutdown of your device.
+
 ## Alternatives
+* PostgreSQL
+* Redis
+* MariaDB
+* Microsoft SQL Server
+* CouchDB
+* ArangoDB
+* CouchBase
+* RethinkDB
+* Oracle Database
+* Firebird
+* MySQL
+* Cassandra
+* Sedna
+* Apache Cassandra
+* RavenDB
+* Amazon WorkDocs
+* DynamoDB
 
 # Linters
 ## What is a Linter
