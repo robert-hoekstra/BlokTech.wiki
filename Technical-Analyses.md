@@ -545,10 +545,8 @@ I started to love VSC even more. Some reasons why I like it:
 * Workspaces
 * Themes
 * Source control (GIT)commit via your code editor!
-![Commit from VSC](https://github.com/robert-hoekstra/BlokTech/blob/master/afbeeldingen/vcscommit.png)
 
 ### Extensions
-![VSC Extensions](https://github.com/robert-hoekstra/BlokTech/blob/master/afbeeldingen/vcsextensions.png)
 I installed quite some extensions that improve my workflow. the extensions that I installed are.
 
 #### Code Runner
