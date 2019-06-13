@@ -127,39 +127,123 @@ JavaScript can also be used for server-side-scripting. Thus the client does not 
 * Browser Support
 
 ## Alternatives
-CoffeeScript
-Dart
-TypeScript
-ClojureScript
-Opal
-Elm
-Kaffeine
-Roy
+* CoffeeScript
+* Dart
+* TypeScript
+* ClojureScript
+* Opal
+* Elm
+* Kaffeine
+* Roy
 
 ## Sources:
 [Pro's and Con's](https://guide.freecodecamp.org/javascript/advantages-and-disadvantages-of-javascript/)
 
-# Node
+# Node.JS
+For this project we used a package called Node.JS.
+
 ## What is Node.JS?
+Node.JS is a package that comes with a JavaScript engine. Thus the package enables developers to write and run JavaScript locally without a browser environment. Node.JS can be installed on Windows, Mac OS X and Linux. 
+
 ## Why do we use Node.JS?
-## Threading
+We use Node.JS to write a JavaScript application. But we can also use only other JavaScript based application. The main functionalities/packages that we use are NPM and Express. Both are discussed further on in this wiki.
+
+With Node.JS we can run an application or server on a localhost with any desired port. Thus making development without an internet connection possible. But also without the need of a engine in a browser. 
+
 ## Engine
+Node.JS comes with it's own engine required by JavaScript to run. It has a build in HTTP-server which enables a developer to run a webserver without environments as Apache en nginx.
+
+## Install Node.JS
+[Install Node.JS](https://nodejs.org/en/)
+follow the instructions for your Operating System in order to install Node.JS on your machine.
+
+[Node.JS Wiki](https://nl.wikipedia.org/wiki/Node.js)
 
 # NPM
 ## What is NPM?
+NPM is a package manager for JavaScript. It is the default manager within Node.JS.
+Trough the terminal one can use the command-line client of NPM to get and install packages that are available within the NPM library. This makes it possible for developers to create applications with or on top of dependencies downloaded from NPM.
+ 
 ## Why do we use NPM?
+With NPM it is easy for a developer to add dependencies to his or her application. The dependencies are maintained and fixed by the community. The packages are open-source and people can shoot in fixes so that the creator of the package can hotfix the dependency. Trough NPM it is easy to install dependencies that are required for an application, these dependencies are stated in the package.json file (discussed further on in this wiki).
+
 ## Installing NPM
-## Installing Packages (dependencies)
-## Pro's and Con's of NPM
+NPM is automatically installed by installing Node.JS
+One can then access the NPM functionalities by running the `'npm'` command in the terminal. I used my terminal on a Macintosh.
+
+To check if NPM is correctly installed. Use `npm -v` in your terminal. If you get feedback stating the NPM version, it is correctly installed.
+
+## Installing Packages (dependencies).JSON
+To start using and installing packages one first need to create a package.json file in the root directory of the project. To do so, navigate with the terminal to the directory that is your root. Then execute the following command: `npm init`. Follow the instructions in your terminal. There should now be a newly created package.json in your directory. 
+
+Now we can use the command: `npm install --save` followed by the `packagename` to install a package. The package can be found in the newly created node_modules folder.
+Because we used the `--save` NPM automatically wrote the dependency to the package.json file.
+
+Not all dependencies are needed for the end-user. Some are only functional for developer. thus we can use `npm install --savedev`. It will do the same thing as --save but now it will write to the dev dependencies section in your package.json file.
+
+Now when we move our application (and package.json file) to another machine. One only has to run the `npm install` command to install all the required dependencies of the application. 
+
+## Updating Dependencies
+The sole purpose of installing packages this way and not just .zipping the whole project. Is that via NPM and the .json file, one can easily update all or some packages with the `NPM update` command.
+
 ## Alternatives
+* Yarn
+* Aptitude
+* Bower
+* Advanced Package Tool
+* pnpm
+* Linuxbrew
+* ndm
+* Nix Package Manager
+* Pak
+* Yum Package Manager
+* jamjs
+* Cloudsmith
+* Alcatraz
+* Verdaccio
+* toast
+* Open-Registry
+* NeoSetup Updater
+* RPM Package Manager
+[More information about alternatives](https://alternativeto.net/software/npm/)
 
 # Express.JS
 ## What is Express.JS
+Express.JS is a web application framework for Node.jS. It makes it possible to develop web applications and use API's within the framework. It can serve static and dynamic files. it uses a templating engine to make developing web applications faster and more dynamic.
+
 ## Why do we use Express.JS
+
 ## Installing Express
+To install Express we can use the NPM commandline-client. By typing `npm install -g express` express.js will be installed globally on your machine.
+
+To make Express available for your application. go to the root of the application and run the `npm install express --save` command. This will run the installation of the express package. Make sure that the entry point of your package.json is set to a file that is going to contain your application. For instance app.js
+
+To start your application you have to set a few properties in your newly created app.js file:
+
+_Code taken from Expressjs.com_
+```
+const express = require('express')
+const app = express()
+const port = 3000
+
+app.get('/', (req, res) => res.send('Hello World!'))
+
+app.listen(port, () => console.log(`Example app listening on port ${port}!`))
+```
+
+After that run the `node app.js` command to start your server on localhost:3000
+This is the very foundation of your Express Framework
+
+## Routing
+Express makes it easy for us to implement routing to our application. Long story short, it enables to application to execute a command and thus producing a given output when it gets an request on a given path such as the root or /index /about /contact etcetera.
+
+This makes it possible to handle and serve page-requests. But also to serve status codes to the user and handle error messages.
+
 ## Pro's and Con's of Express
 ## Add new functionalities
 ## Alternatives
+
+[Express Website](https://expressjs.com)
 
 # MongoDB
 ## What is MongoDB
