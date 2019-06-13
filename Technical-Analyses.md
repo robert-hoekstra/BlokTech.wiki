@@ -80,11 +80,64 @@ The Tech analyses is a part of the project that lets one proof it understands th
 
 
 # JavaScript
+For this course we used JavaScript. We started the Tech course with a bootcamp [Eloquent JavaScript](https://eloquentjavascript.net/). After two weeks we started with building an application. Why? because most of the stuff we encountered was going to be JavaScript-based.
+
 ## What is JavaScript
+JavaScript is a script-language used by webdevelopers to to make webpages interactive. And to build webapplications. In most cases it is added on top of a HTML document (with added CSS).
+
+JavaScript is a object-oriented language. It inherits trough prototyping and not through classes. Thus makes JavaScript different to other object-oriented languages.
+
+JavaScript mainly runs on an engine within a browser (with exception of Node.JS).
+The main browsers use the following engines:
+* Chrome uses - V8
+* Firefox - SpiderMonkey
+* Internet Explorer - Chakra
+
+In order to run JavaScript locally we need to use a package called Node.JS. We'll come to that later in the analyses
+ 
 ## Why do we use JavaScript
+JavaScript is one of the most popular languages used by many people worldwide. Thus it is maintained and updated by the JavaScript community. Making it a state of the art recent language. The language is also supported by many browsers and thus devices.
+
+The language is easily understandable and if written correctly it is easy to read by other developers.
+
 ## Threading
+JavaScript is a single-thread language. That means that it can handle a one command at a time. However there are many methods to make JavaScript act like a multi-threading program.
+
+## Client-Side
+JavaScript can be used on the client side to enhance a webpage or add more functionalities. However not every client allows the use or supports JavaScript. JavaScript should be an addition instead of a requirement. 
+
+## Server-Side
+JavaScript can also be used for server-side-scripting. Thus the client does not need JavaScript as the server serves different files already worked on by JavaScript.
+
 ## Pro's Con's
+
+### Advantages
+* Speed
+* Simplicity
+* Popularity
+* Interoperability
+* Server Load
+* Rich interfaces
+* Extended Functionality
+* Versatility
+* Updates
+
+### Disadvantages
+* Client-Side Security
+* Browser Support
+
 ## Alternatives
+CoffeeScript
+Dart
+TypeScript
+ClojureScript
+Opal
+Elm
+Kaffeine
+Roy
+
+## Sources:
+[Pro's and Con's](https://guide.freecodecamp.org/javascript/advantages-and-disadvantages-of-javascript/)
 
 # Node
 ## What is Node.JS?
