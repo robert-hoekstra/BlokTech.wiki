@@ -477,13 +477,20 @@ We can navigate, make directories, create empty files, install packages, execute
 
 ## Bash
 The terminal uses different kinds of profiles to run. For this project it is mandatory to have a bash profile. The bash profile enables us to work with the packages and applications such as node, express and NPM.
-![My customized profile](https://github.com/robert-hoekstra/BlokTech/blob/master/afbeeldingen/Terminal.png)
+![My Star Wars Themed Terminal](https://github.com/robert-hoekstra/BlokTech/blob/master/afbeeldingen/Terminal.png)
 
 We can also customize our bash.profile. By customizing the bash profile we can change the behaviour of the terminal and the commandline. My commandline now tells me where I am and at what timestamp I executed a command. Also it asks me 'What would you like me to do 🎤.
 
-I used the link below to customize my profile.
+I also added a allias that when I enter the `ls` command it actually executes `ls -GFh` which gives me a prettier overview of the directorylist.
+
+I also added ANSI colors that makes it possible to have different colors in your terminal for hierarchy purposes.
+
+I also customized apple's MOTD with `sudo nano /etc/motd`. So now when I start my terminal it displays a ASCII Star Wars titel.
+
+I used the links below to customize my profile.
 
 [A pretty neat website with a customization tutorial](https://natelandau.com/my-mac-osx-bash_profile/)
+[Customize MOTD](http://osxdaily.com/2007/01/30/change-the-mac-os-x-terminals-message-of-the-day/)
 
 ## Theme
 ![Preferences of Apple's Terminal](https://github.com/robert-hoekstra/BlokTech/blob/master/afbeeldingen/Terminal-colors.png)
@@ -556,13 +563,13 @@ I started to love VSC even more. Some reasons why I like it:
 * Source control (GIT)commit via your code editor!
 
 ### Extensions
-I installed quite some extensions that improve my workflow. the extensions that I installed are.
+I installed quite some extensions that improve my workflow. You can easily browse and install extensions in the VSC extension section. The extensions that I installed are:
 
 #### Code Runner
-Code runner is an extension that gives the ability to run various pieces of code (multiple languages) within the code editor.
+Code runner is an extension that gives the ability to run various pieces of code (multiple languages) within the code editor. The sole purpose why I downloaded VCS. I did not like the workflow of testing JavaScript in Chrome all the time.
 
 #### Dracula Official
-Dracula Official is in my opinion a great theme that changes color for the whole GUI but also for the syntax of all languages.
+Dracula Official is in my opinion a great theme that changes color for the whole GUI but also for the syntax of all languages. It makes it easy read everything and the darker color scheme is pretty 
 
 #### ESLint
 The ESLint extension is an extension that checks my (JavaScript) code live while writing. It checks for definitions, syntax and code errors.
@@ -580,7 +587,7 @@ This extension is smart, it can read outside of a specific file you are working 
 This extension runs npm scripts defined in the package.json file. It validates installed modules against the dependencies defined in the package.json.
 
 #### NPM Intellisense
-Same goes for IntelliSense for CSS class names in HTML. This extension autocompletes stuff like `var express = require('AUTOCOMPLETE')` So it discovers packages within your workspace. Very useful to exclude typos!
+Same goes for IntelliSense for CSS class names in HTML. This extension autocompletes stuff like `var express = require('AUTOCOMPLETE')` So it discovers packages within your workspace. Very useful to exclude typos! And it also gives a slight confirmation if the files that you are trying to require are actually reachable.
 
 #### Open HTML in Default Browser
 Right click, open to default browser. Nothing more nothing less.
@@ -597,7 +604,10 @@ VSC comes with a lot default themes. And it also gives the option the install fr
 
 I choose for the Dracula Official Theme. I really like the purple/blue interface and the syntax coloring is really great easy to oversee. 
 
+![Dracule active in my project](https://github.com/robert-hoekstra/BlokTech/blob/master/afbeeldingen/Dracula-big.png)
+
 ## Other Code Editors
-* Sublime <- In my opinion a lesser version of VSC. Same functionalities but less graphical and not really user-friendly if it comes to adding and modifying the editor.
-* Brackets <- Live preview of your html
-* Atom
+* Sublime <- In my opinion a lesser version of VSC. Same functionalities but less graphical and not really user-friendly if it comes to adding and modifying the editor. But it is really 'zen' so I think that working in Sublime has it's perks as wel.
+* Brackets <- Live preview of your html. I used Brackets at the beginning of this year. Did not like it that much. 
+
+* Atom <- As far as I have seen is Atom quite similar to VSC. Did not use Atom because VCS managed to fix all my problems.
