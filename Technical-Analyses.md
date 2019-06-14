@@ -422,7 +422,6 @@ We use linters to assist us in writing clean and neat code. A linter will tell u
 
 ## Popular JavaScript Linters
 ### EsLint
-![EsLint](https://github.com/robert-hoekstra/BlokTech/blob/master/afbeeldingen/Eslint.png)
 * Support is up to date
 * Easy Output
 * Better checking of problems
@@ -477,7 +476,7 @@ We can navigate, make directories, create empty files, install packages, execute
 
 ## Bash
 The terminal uses different kinds of profiles to run. For this project it is mandatory to have a bash profile. The bash profile enables us to work with the packages and applications such as node, express and NPM.
-![My Star Wars Themed Terminal](https://github.com/robert-hoekstra/BlokTech/blob/master/afbeeldingen/Terminal.png)
+![My Star Wars Themed Terminal](https://github.com/robert-hoekstra/BlokTech/blob/master/afbeeldingen/terminalSW.png)
 
 We can also customize our bash.profile. By customizing the bash profile we can change the behaviour of the terminal and the commandline. My commandline now tells me where I am and at what timestamp I executed a command. Also it asks me 'What would you like me to do 🎤.
 
