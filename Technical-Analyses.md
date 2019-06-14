@@ -2,7 +2,6 @@
 This section of the wiki describes several technical research and practices. From using a code editor to customizing ones Terminal.
 The Tech analyses is a part of the project that lets one proof it understands the principles of the techniques used throughout the course.
 
-# Table of Contents
 - [JavaScript](#javascript)
   * [What is JavaScript](#what-is-javascript)
   * [Why do we use JavaScript](#why-do-we-use-javascript)
@@ -95,6 +94,7 @@ The Tech analyses is a part of the project that lets one proof it understands th
     + [WorkSpaces](#workspaces)
     + [Themes](#themes)
   * [Other Code Editors](#other-code-editors)
+
 
 # JavaScript
 ![JavaScript](https://github.com/robert-hoekstra/BlokTech/blob/master/afbeeldingen/JavaScript.png)
