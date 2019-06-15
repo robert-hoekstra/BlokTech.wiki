@@ -531,6 +531,8 @@ When you are done with all your commits you can also make a push. By pushing you
 ## GitHub Desktop
 GitHub Desktop is a GUI that makes all your connected repo's (locally) and branches available in a user interface. One can also commit and push (and pull) within the client if the repo's are connected to a url in github.
 
+I used this GUI a lot during the course and I really liked working with it. However if it comes to merging and pulling out of different branches, for instance when we are working with several developers and multiple branches, I find the terminal a bit more handy than the GUI. 
+
 NOTE: If you change branches in GitHub Desktop the previous branch becomes 'hidden' it might look like those files are deleted but that is not the case.
 
 # Code Editors
