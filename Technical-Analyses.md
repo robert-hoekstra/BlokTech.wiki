@@ -97,7 +97,7 @@ The Tech analyses is a part of the project that lets one proof it understands th
 
 
 # JavaScript
-![JavaScript](https://github.com/robert-hoekstra/BlokTech/blob/master/afbeeldingen/JavaScript.png)
+![JavaScript](https://github.com/robert-hoekstra/BlokTech/blob/master/backup/afbeeldingen/JavaScript.png)
 For this course we used JavaScript. We started the Tech course with a bootcamp [Eloquent JavaScript](https://eloquentjavascript.net/). After two weeks we started with building an application. Why? because most of the stuff we encountered was going to be JavaScript-based.
 
 ## What is JavaScript
@@ -156,7 +156,7 @@ JavaScript can also be used for server-side-scripting. Thus the client does not 
 [Pro's and Con's](https://guide.freecodecamp.org/javascript/advantages-and-disadvantages-of-javascript/)
 
 # Node.JS
-![NodeJS](https://github.com/robert-hoekstra/BlokTech/blob/master/afbeeldingen/NodeJS.png)
+![NodeJS](https://github.com/robert-hoekstra/BlokTech/blob/master/backup/afbeeldingen/NodeJS.png)
 For this project we used a package called Node.JS.
 
 ## What is Node.JS?
@@ -177,7 +177,7 @@ follow the instructions for your Operating System in order to install Node.JS on
 [Node.JS Wiki](https://nl.wikipedia.org/wiki/Node.js)
 
 # NPM
-![Node-npm](https://github.com/robert-hoekstra/BlokTech/blob/master/afbeeldingen/node-npm.png)
+![Node-npm](https://github.com/robert-hoekstra/BlokTech/blob/master/backup/afbeeldingen/node-npm.png)
 ## What is NPM?
 NPM is a package manager for JavaScript. It is the default manager within Node.JS.
 Trough the terminal one can use the command-line client of NPM to get and install packages that are available within the NPM library. This makes it possible for developers to create applications with or on top of dependencies downloaded from NPM.
@@ -226,7 +226,7 @@ The sole purpose of installing packages this way and not just .zipping the whole
 [More information about alternatives](https://alternativeto.net/software/npm/)
 
 # Express.JS
-![ExpressJS](https://github.com/robert-hoekstra/BlokTech/blob/master/afbeeldingen/ExpressJS.jpeg)
+![ExpressJS](https://github.com/robert-hoekstra/BlokTech/blob/master/backup/afbeeldingen/ExpressJS.jpeg)
 ## What is Express.JS
 Express.JS is a web application framework for Node.jS. It makes it possible to develop web applications and use API's within the framework. It can serve static and dynamic files. it uses a templating engine to make developing web applications faster and more dynamic.
 
@@ -284,7 +284,7 @@ In express it is easy to add new functionalities by adding middleware and packag
 [Express Website](https://expressjs.com)
 
 # Templating
-![EJS](https://github.com/robert-hoekstra/BlokTech/blob/master/afbeeldingen/Ejs-logo.png)
+![EJS](https://github.com/robert-hoekstra/BlokTech/blob/master/backup/afbeeldingen/Ejs-logo.png)
 ## What is Templating
 Templating is a method to develop fast and dynamic web applications. Templating makes it possible to write 'views' and 'partials' that can be combined together on multiple pages. This editting only one file will result in updating all the pages where the given partial is included.
 
@@ -302,7 +302,7 @@ We use templating to make a dynamic page. With Express we can serve static and d
 Templating makes it fast and easy to write dynamic elements. 
 
 ## EJS
-![EJS Logo](https://github.com/robert-hoekstra/BlokTech/blob/master/afbeeldingen/Ejs-logo.png)
+![EJS Logo](https://github.com/robert-hoekstra/BlokTech/blob/master/backup/afbeeldingen/Ejs-logo.png)
 After several tries of different templating engines I used EJS. I think that EJS is a pretty solid templating engine and it is easy to understand and implement in a project.
 
 ## Start Using EJS
@@ -330,7 +330,7 @@ If you want to use layouts one can install EJS Locals and EJS Express Layouts. H
 * Handlebars < Easy syntax and use of layouts. Might be a better option than EJS in terms of writing better dynamic files.
 
 # MongoDB
-![MongoDB](https://github.com/robert-hoekstra/BlokTech/blob/master/afbeeldingen/mongodb.jpeg)
+![MongoDB](https://github.com/robert-hoekstra/BlokTech/blob/master/backup/afbeeldingen/mongodb.jpeg)
 ## What is MongoDB
 MongoDB is a database client that can run online or locally. It is used to create collections and store data in a dataset. By using a database an application can retrieve and write data to and from the database.
 
@@ -496,7 +496,7 @@ I used the links below to customize my profile.
 You can also change a lot of preferences trough the preference options. Such as themes and color usage. But also how the cursor reacts or add some shortcuts.
 
 # GIT
-![GIT](https://github.com/robert-hoekstra/BlokTech/blob/master/afbeeldingen/git.png)
+![GIT](https://github.com/robert-hoekstra/BlokTech/blob/master/backup/afbeeldingen/git.png)
 ## What is GIT
 Git is version management system. The system can read and contain complete file directories. Git works with repositories. Within the repositories one can make branches. 
 
@@ -527,7 +527,7 @@ Committing is a form of compiling your directory so it is ready to be pushed int
 When you are done with all your commits you can also make a push. By pushing your commits you actually make changes to the branches/repo where the commits were allocated to. So before this stage, nothing changes to the live repo/branch. Until you make the actual push happen.
 
 ## GitHub
-![Github Desktop](https://github.com/robert-hoekstra/BlokTech/blob/master/afbeeldingen/githubdesktop.png)
+![Github Desktop](https://github.com/robert-hoekstra/BlokTech/blob/master/backup/afbeeldingen/githubdesktop.png)
 ## GitHub Desktop
 GitHub Desktop is a GUI that makes all your connected repo's (locally) and branches available in a user interface. One can also commit and push (and pull) within the client if the repo's are connected to a url in github.
 
@@ -548,7 +548,7 @@ Code editors make coding easier and most of the time they make working within a 
 We use a code editor for various reasons. Of course to write code in different languages. But also to be more productive while writing code. There are a lot of different editors (see the latest section of this chapter).
 
 ## Visual Studio Code
-![Visual Studio Code](https://github.com/robert-hoekstra/BlokTech/blob/master/afbeeldingen/VSC.png)
+![Visual Studio Code](https://github.com/robert-hoekstra/BlokTech/blob/master/backup/afbeeldingen/VSC.png)
 I used to write code in Sublime for quite a long time. During this year I switched to Brackets because of the live projection of your application in a browser which I found very handy.
 
 However during this project I switched to Visual Studio Code. At first I did so because I wanted to run JavaScript within a local console (instead of needing a browser all the time). Later on when I fully understood JavaScript on a local machine. 
@@ -601,11 +601,11 @@ Workspaces are great. In VSC you can define a workspace and have a complete over
 
 ### Themes
 VSC comes with a lot default themes. And it also gives the option the install free and paid themes.
-![Dracula Theme](https://github.com/robert-hoekstra/BlokTech/blob/master/afbeeldingen/VSCGUI.png)
+![Dracula Theme](https://github.com/robert-hoekstra/BlokTech/blob/master/backup/afbeeldingen/VSCGUI.png)
 
 I choose for the Dracula Official Theme. I really like the purple/blue interface and the syntax coloring is really great easy to oversee. 
 
-![Dracule active in my project](https://github.com/robert-hoekstra/BlokTech/blob/master/afbeeldingen/Dracula-big.png)
+![Dracule active in my project](https://github.com/robert-hoekstra/BlokTech/blob/master/backup/afbeeldingen/Dracula-big.png)
 
 ## Other Code Editors
 * Sublime <- In my opinion a lesser version of VSC. Same functionalities but less graphical and not really user-friendly if it comes to adding and modifying the editor. But it is really 'zen' so I think that working in Sublime has it's perks as wel.
