@@ -139,7 +139,7 @@ My Static site will be hosted on a local machine.
 The url will be updated if I choose to host the site online or somewhere else (GitHub).
 
 ### Sitemap
-![Sitemap Love can't Weight](https://github.com/robert-hoekstra/BlokTech/blob/master/afbeeldingen/Schermafbeelding%202019-05-07%20om%2010.47.35.png?raw=true)
+![Sitemap Love can't Weight](https://github.com/robert-hoekstra/BlokTech/blob/master/backup/afbeeldingen/Schermafbeelding%202019-05-07%20om%2010.47.35.png?raw=true)
 
 
 ### Wireframes
